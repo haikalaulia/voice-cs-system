@@ -1,0 +1,11 @@
+audio,WER,CER,error_type
+audio01,18.18,4.69,Minor / OK
+audio02,11.11,1.79,Minor / OK
+audio03,9.09,1.52,Minor / OK
+audio04,10.0,1.82,Minor / OK
+audio05,55.56,13.79,High STT error
+audio06,37.5,7.55,Minor / OK
+audio07,100.0,77.94,High STT error
+audio10,111.11,83.33,High STT error
+audio11,125.0,104.26,High STT error
+audio14,100.0,75.0,High STT error

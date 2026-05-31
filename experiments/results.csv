@@ -1,0 +1,602 @@
+"Aku mau book flight ke jedah minggu depan, bisa bantu schedule.","[('Aku', 'ID'), ('mau', 'ID'), ('book', 'EN'), ('flight', 'EN'), ('ke', 'ID'), ('jedah', 'AR'), ('minggu', 'ID'), ('depan', 'ID'), (',', 'OTH'), ('bisa', 'ID'), ('bantu', 'ID'), ('schedule', 'EN'), ('.', 'OTH')]","(0.27, 0.64, 0.09)",preserve,"Tentu, aku bisa bantu!
+
+Untuk bisa bantu **schedule** dan cari **flight** yang paling cocok ke Jeddah minggu depan, aku butuh beberapa detail lebih lanjut nih. Bisa kasih tau aku:
+
+1.  Kamu mau **depart** dari kota mana?
+2.  Tanggal berapa tepatnya kamu mau berangkat dan, kalau ada, tanggal kembali (apakah ini **one-way** atau **round trip**)?
+3.  Berapa jumlah **passengers** yang akan berangkat (dewasa, anak-anak, bayi)?
+4.  Ada **preferred airline** atau waktu keberangkatan tertentu?
+5.  **Budget** atau **travel class** yang diinginkan (misalnya Economy, Business)?
+
+Setelah aku dapat info ini, aku bisa mulai cari dan kasih beberapa opsi **flight** buat kamu."
+Aku butuh travel umrah simple tapi include Madinah visit.,"[('Aku', 'ID'), ('butuh', 'ID'), ('travel', 'EN'), ('umrah', 'AR'), ('simple', 'EN'), ('tapi', 'ID'), ('include', 'EN'), ('Madinah', 'AR'), ('visit', 'EN')]","(0.44, 0.33, 0.22)",preserve,"Oke, ngerti banget nih kebutuhan kamu! Travel umrah yang simple tapi *definitely* include Madinah itu banyak kok pilihannya. Kuncinya ada di *budget* dan apa aja yang *really essential* buat kamu.
+
+Untuk paket seperti ini, biasanya yang kamu cari adalah:
+
+1.  **Paket Umrah Reguler/Hemat:** Ini adalah *standard package* yang paling umum. Fokusnya ke ibadah inti dan fasilitas yang nyaman tapi tidak mewah.
+2.  **Include Madinah Visit:** Ini sudah jadi standar di hampir semua paket umrah kok. Jadi nggak perlu khawatir, kunjungan ke Madinah (biasanya 3-4 hari) pasti ada.
+
+**Apa Saja yang Biasanya Termasuk dalam Paket Simple tapi Lengkap:**
+
+*   **Penerbangan PP (Return Flight):** Biasanya *economy class* dengan maskapai yang *reliable* (misalnya Garuda Indonesia, Saudia Airlines, Turkish Airlines, Oman Air, dll.). Bisa *direct flight* atau transit, tergantung pilihan dan harga.
+*   **Akomodasi:** Hotel bintang 3 atau 4 di Makkah dan Madinah. Yang penting *clean, comfortable*, dan aksesnya mudah ke Masjidil Haram/Nabawi (bisa jalan kaki atau ada *shuttle*).
+*   **Visa Umrah:** Udah *include* dalam paket.
+*   **Transportasi:** Bus AC untuk antar-jemput bandara, Makkah-Madinah, dan *local sightseeing* (Ziyarah) di kedua kota.
+*   **Makanan:** Umumnya *full board* (sarapan, makan siang, makan malam) atau *half board* (sarapan & makan malam). Menu biasanya buffet dengan variasi makanan Indonesia dan internasional.
+*   **Pembimbing/Mutawwif:** Penting banget untuk panduan ibadah selama di sana, dari manasik hingga bimbingan di Tanah Suci.
+*   **Ziyarah:** Kunjungan ke tempat-tempat bersejarah dan ikonik di Makkah (Jabal Tsur, Jabal Rahmah, Mina, Muzdalifah, Arafah) dan Madinah (Masjid Quba, Jabal Uhud, Kebun Kurma).
+*   **Perlengkapan Umrah:** Biasanya dapat koper, tas tenteng, kain ihram (untuk laki-laki), bergo/kerudung (untuk perempuan), buku panduan, seragam, dll.
+*   **Asuransi Perjalanan:** Kadang *include*, kadang *optional*. Penting untuk punya.
+
+**Tips Mencari & Memilih:**
+
+1.  **Cek Izin PPIU:** Pastikan *travel agent* yang kamu pilih punya izin resmi dari Kemenag (Penyelenggara Perjalanan Ibadah Umrah). Ini *non-negotiable* untuk keamanan kamu.
+2.  **Detail Itinerary:** Minta *detail itinerary* harian. Pastikan jelas durasi di Makkah dan Madinah-nya berapa lama. Idealnya minimal 4-5 hari di Makkah dan 3-4 hari di Madinah.
+3.  **Lokasi Hotel:** Tanyakan jarak hotel ke Masjidil Haram dan Masjid Nabawi. Makin dekat makin nyaman, walaupun kadang harga sedikit beda.
+4.  **Baca Review:** Cari tahu *feedback* dari jamaah sebelumnya tentang *travel agent* tersebut.
+5.  **Tanyakan Apa yang *Tidak* Termasuk:** Biar nggak ada *surprise fee* nanti. Biasanya biaya paspor, vaksin meningitis, *laundry*, belanja pribadi, atau kelebihan bagasi itu *personal expense* dan tidak termasuk.
+6.  **Perbandingan Harga:** Jangan cuma lihat satu *travel agent*. Bandingkan 2-3 pilihan untuk mendapatkan penawaran terbaik sesuai kebutuhanmu.
+
+Banyak *travel agent* besar maupun kecil yang punya *package* seperti ini. Coba mulai *browsing* dengan kata kunci ""paket umrah reguler plus Madinah,"" ""umrah hemat Madinah,"" atau ""paket umrah bintang 3/4.""
+
+Semoga lancar dan mabrur umrahnya!"
+Can you help aku arrange transport dari Jeddah ke Madinah tomorrow?,"[('Can', 'EN'), ('you', 'EN'), ('help', 'EN'), ('aku', 'ID'), ('arrange', 'EN'), ('transport', 'EN'), ('dari', 'ID'), ('Jeddah', 'AR'), ('ke', 'ID'), ('Madinah', 'AR'), ('tomorrow', 'EN')]","(0.55, 0.27, 0.18)",preserve,"Tentu, aku bisa bantu kasih informasi tentang cara arrange transport dari Jeddah ke Madinah untuk besok. Sayangnya, aku nggak bisa langsung book tiket atau atur transportasinya for you, tapi aku bisa kasih opsi dan saran terbaik.
+
+Here are your main options:
+
+1.  **Haramain High-Speed Railway (Kereta Cepat Haramain):**
+    *   **Paling cepat dan nyaman.** Perjalanan sekitar 2-2.5 jam.
+    *   **Departure:** Dari King Abdulaziz International Airport (KAIA) di Jeddah atau dari Jeddah Central Station.
+    *   **Booking:** Sangat disarankan untuk **book tiket online secepatnya** di website [hhr.sa](https://www.hhr.sa/) atau di stasiun. Karena untuk besok, tiket bisa cepat habis.
+    *   **Pro-tip:** Ini pilihan terbaik kalau kamu mau hemat waktu dan kenyamanan.
+
+2.  **SAPTCO Bus:**
+    *   **Paling ekonomis.** Perjalanan lebih lama, sekitar 5-6 jam (termasuk stop).
+    *   **Departure:** Dari SAPTCO Bus Station di Jeddah (ada beberapa lokasi, yang utama biasanya dekat Balad atau Al-Faisaliyah).
+    *   **Booking:** Bisa beli tiket online di website [saptco.com.sa](https://www.saptco.com.sa/) atau langsung di terminal. Untuk besok, beli online lebih aman.
+
+3.  **Private Taxi/Car Service:**
+    *   **Paling fleksibel dan langsung.** Bisa jemput kamu dari mana saja di Jeddah (termasuk airport) dan antar langsung ke tujuan di Madinah.
+    *   **Cost:** Ini opsi termahal.
+    *   **How to find:** Kamu bisa cari di bandara banyak private taxi atau hubungi hotel kamu untuk arrange. Atau bisa coba apps seperti Careem/Uber, tapi untuk jarak antar kota gini harganya bisa sangat tinggi dan nggak semua driver mau.
+
+**Saran aku untuk besok:**
+*   **Segera cek ketersediaan dan booking tiket Kereta Cepat Haramain via [hhr.sa](https://www.hhr.sa/).** Ini opsi terbaik kalau masih ada tiket.
+*   Kalau tiket kereta sudah habis, **langsung cek website SAPTCO atau datangi terminal bus mereka** secepatnya untuk tiket bus.
+
+Pastikan kamu tahu persis dari mana kamu akan berangkat di Jeddah (misal: dari bandara atau dari area kota tertentu) untuk memilih rute terbaik.
+
+Semoga membantu dan lancar perjalanannya ya!"
+Explain step by step cara apply visa Saudi dengan benar.,"[('Explain', 'EN'), ('step', 'EN'), ('by', 'EN'), ('step', 'EN'), ('cara', 'ID'), ('apply', 'EN'), ('visa', 'EN'), ('Saudi', 'EN'), ('dengan', 'ID'), ('benar', 'ID')]","(0.7, 0.3, 0.0)",preserve,"Tentu, ini panduan step-by-step cara apply visa Saudi dengan benar, disesuaikan dengan jenis visa yang paling umum:
+
+Saudi Arabia kini memiliki beberapa jenis visa, dan yang paling populer untuk turis adalah **eVisa Turis**. Namun, untuk keperluan lain (bisnis, kunjungan keluarga, pekerjaan, haji/umrah di luar paket agen), prosesnya mungkin berbeda dan memerlukan aplikasi melalui Kedutaan atau VFS Tasheel.
+
+Kita akan bahas keduanya:
+
+---
+
+### Bagian 1: Aplikasi eVisa Turis (Paling Umum & Mudah)
+
+Ini adalah opsi terbaik jika tujuan Anda adalah berwisata atau menghadiri acara non-bisnis. eVisa ini biasanya berlaku untuk 90 hari kunjungan dalam 1 tahun.
+
+**1. Cek Kelayakan (Eligibility):**
+*   **Warga negara Indonesia:** Berhak mengajukan eVisa turis.
+*   **Tujuan:** Murni untuk pariwisata, mengunjungi teman/keluarga, atau menghadiri acara yang tidak bersifat komersial.
+
+**2. Siapkan Dokumen Digital yang Diperlukan:**
+*   **Paspor:** Scan halaman biodata paspor Anda. Pastikan paspor masih memiliki **validity lebih dari 6 bulan** sejak tanggal rencana masuk ke Saudi Arabia.
+*   **Foto Digital:** Foto berwarna terbaru dengan latar belakang putih, ukuran standar paspor (biasanya 2x2 inci atau 3.5x4.5 cm, headshot). Pastikan kualitasnya bagus, wajah terlihat jelas, dan tanpa kacamata/topi (kecuali alasan agama).
+*   **Detail Penerbangan & Akomodasi (Opsional tapi disarankan):** Meskipun tidak selalu wajib di-upload, memiliki detail tiket pesawat pulang-pergi dan booking hotel bisa memperlancar proses.
+*   **Kartu Kredit/Debit:** Untuk pembayaran biaya visa secara online.
+
+**3. Langkah-langkah Aplikasi Online:**
+
+*   **A. Kunjungi Situs Resmi:**
+    *   Buka website resmi eVisa Saudi Arabia: **[visa.visitsaudi.com](https://visa.visitsaudi.com/)** atau **[www.visitsaudi.com](https://www.visitsaudi.com/)**
+    *   Klik ""Apply for a Visa"" atau ""Get Your eVisa"".
+
+*   **B. Buat Akun / Mulai Aplikasi:**
+    *   Anda mungkin perlu membuat akun terlebih dahulu atau bisa langsung memulai aplikasi sebagai ""Guest"". Disarankan membuat akun untuk memudahkan pelacakan.
+
+*   **C. Isi Formulir Aplikasi:**
+    *   **Data Pribadi:** Masukkan informasi sesuai paspor Anda (nama lengkap, tanggal lahir, tempat lahir, kewarganegaraan, nomor paspor, tanggal terbit/kadaluarsa paspor).
+    *   **Detail Perjalanan:** Tanggal rencana masuk/keluar, tujuan kunjungan (tourism), di mana Anda akan tinggal (bisa perkiraan kota atau nama hotel jika sudah ada).
+    *   **Informasi Kontak:** Alamat email, nomor telepon, alamat rumah.
+    *   **Pertanyaan Keamanan/Kesehatan:** Jawab semua pertanyaan dengan jujur.
+
+*   **D. Unggah Dokumen:**
+    *   **Upload scan halaman biodata paspor** Anda.
+    *   **Upload foto digital** Anda sesuai spesifikasi.
+
+*   **E. Bayar Biaya Visa:**
+    *   Biaya visa turis Saudi bervariasi, biasanya sekitar SAR 400-500 (termasuk biaya asuransi kesehatan wajib).
+    *   Lakukan pembayaran menggunakan kartu kredit atau debit internasional Anda. Pastikan kartu Anda memiliki saldo cukup dan fitur transaksi online diaktifkan.
+
+*   **F. Review dan Submit:**
+    *   Periksa kembali semua informasi yang Anda masukkan. Pastikan tidak ada typo atau kesalahan.
+    *   Baca dan setujui syarat dan ketentuan.
+    *   Klik ""Submit Application"".
+
+*   **G. Tunggu Email Konfirmasi:**
+    *   Setelah aplikasi disubmit dan pembayaran berhasil, Anda akan menerima email konfirmasi.
+    *   Biasanya, eVisa turis akan diproses dan dikirimkan ke email Anda dalam hitungan menit hingga beberapa jam. Namun, bisa juga memakan waktu hingga 3 hari kerja dalam beberapa kasus.
+
+*   **H. Cetak eVisa Anda:**
+    *   Setelah menerima eVisa melalui email, **cetak copy-nya** dan simpan juga versi digital di ponsel Anda. Ini akan diperlukan saat check-in di bandara dan saat kedatangan di Saudi Arabia.
+
+---
+
+### Bagian 2: Aplikasi Visa Non-Turis / Melalui Kedutaan/VFS Tasheel (Untuk Jenis Lain)
+
+Metode ini berlaku untuk visa kerja, visa bisnis, visa kunjungan keluarga (jika bukan eVisa), visa transit, atau visa haji/umrah yang tidak melalui agen travel.
+
+**1. Identifikasi Jenis Visa yang Tepat:**
+*   **Visa Bisnis:** Untuk keperluan rapat, konferensi, pelatihan.
+*   **Visa Kunjungan Keluarga:** Mengunjungi keluarga atau kerabat yang tinggal di Saudi.
+*   **Visa Kerja:** Untuk pekerjaan di Saudi.
+*   **Visa Transit:** Jika Anda hanya akan transit di Saudi dalam perjalanan ke negara lain (ada opsi eVisa transit juga, cek kelayakannya).
+*   **Visa Pelajar:** Untuk studi.
+*   **Visa Diplomatik/Official.**
+
+**2. Cek Persyaratan di Situs Resmi:**
+*   Kunjungi situs resmi Kedutaan Besar Saudi Arabia di Jakarta atau **VFS Tasheel** (penyedia layanan visa resmi untuk Saudi Arabia di banyak negara, termasuk Indonesia).
+*   Situs VFS Tasheel Indonesia: **[www.vfstasheel.com](https://www.vfstasheel.com/)**
+*   Pilih jenis visa Anda, dan lihat daftar dokumen serta formulir yang harus diisi. Persyaratan sangat bervariasi tergantung jenis visa.
+
+**3. Siapkan Dokumen Lengkap:**
+*   **Paspor Asli:** Dengan validitas minimal 6 bulan.
+*   **Formulir Aplikasi Visa:** Unduh dari situs VFS Tasheel/Kedutaan, cetak, dan isi dengan lengkap.
+*   **Foto Berwarna Terbaru:** Ukuran standar paspor (biasanya 2x2 inci), latar belakang putih, tanpa kacamata/topi. Jumlahnya bisa 2 atau 4 lembar.
+*   **Surat Undangan (Invitation Letter):** Dari pihak sponsor/perusahaan/keluarga di Saudi Arabia. Ini adalah dokumen *krusial* untuk visa bisnis atau kunjungan keluarga. Surat ini harus sudah terverifikasi oleh Kementerian Luar Negeri Saudi.
+*   **Surat Keterangan Kerja/Sponsor:** Dari perusahaan Anda di Indonesia.
+*   **Rekening Koran Bank:** Sebagai bukti kemampuan finansial (sering diminta untuk visa kunjungan/bisnis).
+*   **Asuransi Perjalanan:** Yang mencakup masa tinggal di Saudi.
+*   **Tiket Pesawat Pulang-Pergi:** Konfirmasi booking.
+*   **Konfirmasi Akomodasi:** Booking hotel atau alamat tempat tinggal di Saudi.
+*   **Medical Check-up:** Untuk visa kerja atau visa jangka panjang tertentu, mungkin diperlukan laporan pemeriksaan kesehatan dari rumah sakit terakreditasi.
+*   **Dokumen Tambahan:** Tergantung jenis visa (misal: ijazah untuk visa kerja, akta nikah/lahir untuk visa kunjungan keluarga, dll.).
+
+**4. Jadwalkan Janji Temu (Appointment):**
+*   Untuk aplikasi melalui VFS Tasheel, Anda wajib membuat janji temu secara online melalui website mereka.
+*   Pilih tanggal dan waktu yang tersedia.
+
+**5. Datang ke Pusat Aplikasi VFS Tasheel/Kedutaan:**
+*   Datanglah pada tanggal dan waktu yang sudah dijadwalkan.
+*   Bawa semua dokumen asli dan fotokopinya.
+*   Di sana, Anda akan:
+    *   Menyerahkan formulir aplikasi dan dokumen pendukung.
+    *   Melakukan pengambilan data biometrik (sidik jari dan foto digital).
+    *   Mungkin ada wawancara singkat.
+    *   Membayar biaya visa (jika belum dibayar online).
+
+**6. Tunggu Proses Aplikasi:**
+*   Waktu proses bisa bervariasi, dari beberapa hari hingga beberapa minggu, tergantung jenis visa dan kelengkapan dokumen.
+*   Anda biasanya bisa melacak status aplikasi Anda secara online melalui website VFS Tasheel.
+
+**7. Ambil Paspor Anda:**
+*   Setelah visa disetujui, Anda akan diberitahu untuk mengambil paspor Anda di pusat VFS Tasheel.
+*   Periksa kembali detail visa di paspor Anda (jenis visa, tanggal berlaku, jumlah masuk).
+
+---
+
+### Tips Penting Tambahan untuk Semua Jenis Visa:
+
+*   **Mulai Proses Jauh Hari:** Jangan tunggu sampai mepet. Berikan waktu yang cukup untuk persiapan dokumen dan proses visa.
+*   **Cek Situs Resmi:** Selalu rujuk ke situs resmi (Visit Saudi, MOFA KSA, VFS Tasheel Indonesia) untuk informasi terbaru, karena peraturan bisa berubah sewaktu-waktu.
+*   **Akurasi Informasi:** Pastikan semua informasi yang Anda berikan di formulir aplikasi dan dokumen pendukung adalah akurat dan konsisten. Sedikit kesalahan bisa menyebabkan penolakan.
+*   **Pembayaran:** Gunakan metode pembayaran yang sah dan jangan pernah membayar ke pihak yang tidak resmi.
+*   **Fotokopi Dokumen:** Selalu simpan fotokopi atau soft copy dari semua dokumen yang Anda serahkan.
+*   **Kode Pakaian:** Ingat bahwa Saudi Arabia adalah negara dengan budaya konservatif. Patuhi etika berpakaian yang sopan saat Anda berada di sana.
+
+Semoga panduan ini membantu Anda dalam mengajukan visa Saudi Arabia! Selamat merencanakan perjalanan Anda."
+"Ya akhi, uridu book flight ila jaddah al-usbu al-qidam, hal bisa bantu ajidah afdal skedul warihlatan mubasyirah.","[('Ya', 'AR'), ('akhi', 'AR'), ('uridu', 'AR'), ('book', 'EN'), ('flight', 'EN'), ('ila', 'AR'), ('jaddah', 'AR'), ('al-usbu', 'AR'), ('al-qidam', 'AR'), ('hal', 'AR'), ('bisa', 'ID'), ('bantu', 'ID'), ('ajidah', 'AR'), ('afdal', 'AR'), ('skedul', 'ID'), ('warihlatan', 'AR'), ('mubasyirah', 'AR')]","(0.12, 0.18, 0.71)",preserve,"Ahlan ya akhi! Yes, I can definitely help you find the best schedule and a *rihlatan mubasyirah* (direct flight) ila Jeddah for *al-usbu al-qidam*.
+
+To help me search efficiently, could you please tell me:
+1.  What is your departure city (min ay madinah)?
+2.  Do you have specific dates in mind for ""next week""?
+3.  How many passengers will be traveling?
+
+Once I have these details, I'll do my best to find a good option for you, insha'Allah!"
+Uridu arrange transport min Jeddah ila Madinah Ghadan.,"[('Uridu', 'AR'), ('arrange', 'EN'), ('transport', 'EN'), ('min', 'AR'), ('Jeddah', 'AR'), ('ila', 'AR'), ('Madinah', 'AR'), ('Ghadan', 'AR')]","(0.25, 0.0, 0.75)",preserve,Error
+Uridu arrange transport min Jeddah ila Madinah Ghadan.,"[('Uridu', 'AR'), ('arrange', 'EN'), ('transport', 'EN'), ('min', 'AR'), ('Jeddah', 'AR'), ('ila', 'AR'), ('Madinah', 'AR'), ('Ghadan', 'AR')]","(0.25, 0.0, 0.75)",preserve,I want arrange transport from Jeddah to Madinah tomorrow.
+"Book flag ke Jeddah, lanjut ke Madinah, skedul terbaik kapan?","[('Book', 'EN'), ('flag', 'EN'), ('ke', 'ID'), ('Jeddah', 'AR'), ('lanjut', 'ID'), ('ke', 'ID'), ('Madinah', 'AR'), ('skedul', 'ID'), ('terbaik', 'ID'), ('kapan', 'ID'), ('?', 'OTH')]","(0.2, 0.6, 0.2)",preserve,"Oke, ini skedul terbaik untuk itinerary Jeddah lalu lanjut ke Madinah, dengan mempertimbangkan efisiensi dan pengalaman yang nyaman.
+
+**Skedul Terbaik (Durasi Total: 5-7 Hari Ideal)**
+
+**Kapan Waktu Terbaik untuk Berkunjung?**
+*   **Musim Dingin (Desember - Februari):** Ini adalah waktu terbaik! Cuaca sejuk dan nyaman untuk jalan-jalan, sekitar 15-25°C.
+*   **Musim Semi (Maret - Mei) & Musim Gugur (September - November):** Masih oke, tapi sudah mulai hangat hingga panas, sekitar 25-35°C.
+*   **Musim Panas (Juni - Agustus):** Sangat panas (bisa lebih dari 40°C), sebaiknya dihindari jika tidak terbiasa dengan cuaca ekstrem.
+
+**Itinerary Detil:**
+
+---
+
+**Bagian 1: Jeddah (2-3 Hari)**
+
+*   **Arrival:** Terbang langsung ke **King Abdulaziz International Airport (KAIA) di Jeddah (JED)**.
+
+*   **Hari 1: Tiba di Jeddah & Corniche**
+    *   Pagi/Siang: Tiba di Jeddah, check-in hotel. Istirahat sejenak.
+    *   Sore: Jelajahi **Jeddah Corniche**. Nikmati pemandangan Laut Merah, Al-Rahmah Mosque (Masjid Apung), dan King Fahd's Fountain.
+    *   Malam: Makan malam di salah satu restoran pinggir laut.
+
+*   **Hari 2: Jelajah Al-Balad (Old Jeddah)**
+    *   Pagi: Kunjungi **Al-Balad (Historic Jeddah)**, Situs Warisan Dunia UNESCO. Jelajahi gang-gang sempit, rumah-rumah kuno dengan arsitektur khas, dan pasar tradisional (Souq Alawi). Jangan lupa coba jajanan lokal.
+    *   Siang: Makan siang masakan Hijazi.
+    *   Sore: Kunjungi **Nasseef House** atau museum lokal jika tertarik dengan sejarah lebih dalam. Belanja oleh-oleh di souq.
+    *   Malam: Nikmati suasana malam di Al-Balad atau kembali ke area hotel.
+
+*   **Hari 3 (Opsional/Jika Punya Waktu Lebih): Museum atau Belanja**
+    *   Pagi: Kunjungi **Tayebat International City Museum** untuk melihat koleksi artefak dan seni Islam.
+    *   Siang: Berbelanja di salah satu mal modern di Jeddah (misal: Red Sea Mall).
+    *   Sore: Persiapan untuk keberangkatan ke Madinah.
+
+---
+
+**Bagian 2: Perjalanan ke Madinah**
+
+*   **Mode Transportasi Terbaik: Haramain High-Speed Railway (Kereta Cepat Haramain)**
+    *   Ini adalah cara tercepat dan ternyaman dari Jeddah ke Madinah.
+    *   Durasi perjalanan: Sekitar 2-2.5 jam.
+    *   Pastikan booking tiket jauh-jauh hari, terutama di musim ramai. Stasiun kereta di Jeddah ada di King Abdullah Economic City (KAEC) atau Al-Sulaymaniyah.
+
+*   **Hari 3 Sore/Malam (Lanjutan): Tiba di Madinah & Masjid Nabawi**
+    *   Sore: Check-out dari hotel di Jeddah, menuju stasiun kereta.
+    *   Sore/Malam: Naik kereta ke Madinah. Tiba di **Madinah (MED) Haramain High-Speed Railway Station**.
+    *   Malam: Transfer ke hotel (ideal jika dekat dengan Masjid Nabawi). Setelah check-in dan istirahat sejenak, langsung menuju **Masjid Nabawi** untuk shalat dan menikmati suasana yang damai.
+
+---
+
+**Bagian 3: Madinah (2-3 Hari)**
+
+*   **Hari 4: Masjid Nabawi & Raudhah**
+    *   Pagi: Perbanyak ibadah di **Masjid Nabawi**. Usahakan untuk bisa masuk ke **Raudhah** (Taman Surga) – butuh booking melalui aplikasi Nusuk/Tawakkalna untuk pria, sedangkan wanita memiliki waktu khusus.
+    *   Siang: Kunjungi **Makam Rasulullah SAW** dan dua sahabatnya, Abu Bakar dan Umar RA.
+    *   Sore: Jelajahi area sekitar Masjid Nabawi, ada perpustakaan dan museum kecil.
+    *   Malam: Kembali ke Masjid Nabawi untuk shalat dan refleksi.
+
+*   **Hari 5: Ziyarah di Madinah**
+    *   Pagi: Ikuti tour ziyarah (bisa sewa taksi atau ikut rombongan hotel/travel) untuk mengunjungi situs-situs penting:
+        *   **Masjid Quba:** Masjid pertama dalam sejarah Islam.
+        *   **Masjid Qiblatain:** Masjid dengan dua kiblat.
+        *   **Jabal Uhud (Gunung Uhud):** Tempat Pertempuran Uhud dan makam para syuhada.
+        *   **Khandaq (Parit):** Situs Pertempuran Khandaq (Parit).
+        *   **Pusat Penjualan Kurma:** Beli oleh-oleh kurma khas Madinah.
+    *   Siang: Makan siang di restoran lokal.
+    *   Sore: Kembali ke Masjid Nabawi untuk shalat atau belanja di area sekitar.
+
+*   **Hari 6 (Opsional/Jika Punya Waktu Lebih): Refleksi & Belanja**
+    *   Pagi: Waktu luang untuk memperbanyak ibadah di Masjid Nabawi, membaca Al-Quran, atau sekadar menikmati ketenangan.
+    *   Siang: Belanja oleh-oleh di Bin Dawood atau mall sekitar Masjid Nabawi.
+    *   Sore: Persiapan untuk keberangkatan pulang.
+
+---
+
+**Departure:**
+*   Terbang pulang dari **Prince Mohammad bin Abdulaziz International Airport (MED) di Madinah**.
+
+---
+
+**Tips Penting:**
+
+1.  **Visa:** Pastikan sudah memiliki Visa Turis Arab Saudi (bisa e-Visa) atau Visa Umrah jika tujuannya ibadah.
+2.  **Akomodasi:** Di Madinah, sangat disarankan menginap di hotel yang dekat dengan Masjid Nabawi agar mudah bolak-balik. Di Jeddah, pilih area Balad jika suka suasana kuno, atau area Corniche/pusat kota jika lebih modern.
+3.  **Transportasi Lokal:** Di dalam kota, bisa pakai taksi atau aplikasi ride-hailing seperti Uber/Careem.
+4.  **Pakaian:** Kenakan pakaian yang sopan dan longgar. Bagi wanita, abaya adalah wajib di tempat-tempat umum (bisa dibeli di sana).
+5.  **Aplikasi Penting:**
+    *   **Nusuk (sebelumnya Eatmarna/Tawakkalna):** Penting untuk booking Raudhah dan izin Umrah (jika sekalian).
+    *   **Google Maps/Waze:** Untuk navigasi.
+    *   **Uber/Careem:** Untuk transportasi.
+6.  **Mata Uang:** Riyal Saudi (SAR).
+7.  **Bahasa:** Bahasa Arab, tapi di area turis dan hotel banyak yang bisa berbahasa Inggris.
+
+Semoga perjalananmu lancar dan mabrur!"
+"Book flag ke Jeddah, lanjut ke Madinah, skedul terbaik kapan?","[('Book', 'EN'), ('flag', 'EN'), ('ke', 'ID'), ('Jeddah', 'AR'), ('lanjut', 'ID'), ('ke', 'ID'), ('Madinah', 'AR'), ('skedul', 'ID'), ('terbaik', 'ID'), ('kapan', 'ID')]","(0.2, 0.6, 0.2)",preserve,"Oke, siap! Rencana perjalanan Jeddah dan Madinah yang efisien dan nyaman biasanya melibatkan Kereta Cepat Haramain (Haramain High-Speed Railway/HHR).
+
+Berikut adalah skedul terbaik dan tipsnya:
+
+**Asumsi:**
+*   Anda tiba di Bandara Internasional King Abdulaziz (JED), Jeddah.
+*   Anda ingin perjalanan yang efisien dan tidak terburu-buru.
+*   Anda tidak menyebutkan Makkah, jadi saya asumsikan fokusnya adalah Jeddah dan Madinah saja. **(Penting: Jika Anda berencana Umrah, Makkah *wajib* dimasukkan dan itinerary ini perlu disesuaikan dengan Miqat dan ritual Umrah).**
+
+---
+
+### **Skedul Terbaik: Rata-rata 5-7 Hari**
+
+**Waktu Terbaik untuk Perjalanan:**
+*   **Musim Gugur (Oktober-November)** atau **Musim Semi (Maret-Mei)**: Cuaca paling nyaman, tidak terlalu panas.
+*   **Musim Dingin (Desember-Februari)**: Cuaca sejuk dan menyenangkan, tapi bisa jadi lebih ramai.
+*   **Hindari Musim Panas Puncak (Juni-Agustus)**: Suhu bisa sangat ekstrem (40-50°C).
+*   **Ramadan**: Sangat spiritual, tapi sangat padat dan harga lebih tinggi.
+
+---
+
+### **Itinerary Contoh (5 Hari):**
+
+**Hari 1: Tiba di Jeddah & Eksplorasi Kota Lama (Al-Balad)**
+
+*   **Pagi/Siang:** Tiba di **Bandara Internasional King Abdulaziz (JED), Jeddah**.
+    *   **Tips:** Langsung beli SIM Card lokal (STC, Mobily, Zain) di bandara.
+    *   Naik taksi/Uber/Careem ke hotel Anda di Jeddah.
+*   **Sore:** Check-in hotel. Istirahat sejenak.
+*   **Malam:** Jelajahi **Al-Balad (Historic Jeddah)**, Situs Warisan Dunia UNESCO. Nikmati suasana pasar tradisional, arsitektur kuno, dan makan malam di restoran lokal.
+
+**Hari 2: Jeddah Modern & Perjalanan ke Madinah**
+
+*   **Pagi:** Kunjungi area modern Jeddah:
+    *   **Jeddah Corniche**: Nikmati pemandangan Laut Merah.
+    *   **King Fahd's Fountain**: Air mancur tertinggi di dunia (terbaik dilihat saat sore/malam, tapi bisa dilihat siang hari).
+    *   **Al-Rahma Mosque (Floating Mosque)**: Masjid indah yang terlihat mengapung di atas air.
+*   **Siang:** Check-out dari hotel.
+    *   Menuju **Stasiun Kereta Cepat Haramain (HHR) Jeddah** (Stasiun Sulaymaniyah atau King Abdullah Economic City/KAEC, tergantung lokasi hotel Anda).
+    *   Naik kereta HHR ke Madinah. Perjalanan sekitar 2.5 - 3 jam.
+*   **Sore/Malam:** Tiba di **Stasiun HHR Madinah**.
+    *   Naik taksi/Uber/Careem ke hotel Anda di dekat Masjid Nabawi.
+    *   Check-in hotel dan istirahat. Shalat di Masjid Nabawi jika memungkinkan.
+
+**Hari 3: Madinah - Masjid Nabawi & Raudhah**
+
+*   **Sepanjang Hari:** Fokus di **Masjid Nabawi**.
+    *   Perbanyak ibadah dan dzikir di dalam masjid.
+    *   Usahakan masuk ke **Raudhah Sharifah** (area hijau di dalam masjid, antara makam Nabi Muhammad SAW dan mimbar beliau). Perhatikan jam masuk terpisah untuk pria dan wanita (untuk wanita biasanya siang hari atau tengah malam, perlu cek jadwal aplikasi Nusuk/Tawakkalna).
+    *   Mengucapkan salam kepada Nabi Muhammad SAW dan dua sahabatnya, Abu Bakar Siddiq dan Umar bin Khattab RA.
+    *   Ziarah ke **Jannatul Baqi'** (pemakaman di sebelah Masjid Nabawi), tempat banyak sahabat Nabi dimakamkan. Pria bisa masuk, wanita hanya bisa melihat dari luar.
+
+**Hari 4: Ziarah Luar Madinah**
+
+*   **Pagi:** Ikut tur ziarah (bisa pesan di hotel atau naik taksi). Kunjungi tempat-tempat bersejarah:
+    *   **Jabal Uhud**: Lokasi perang Uhud.
+    *   **Masjid Quba**: Masjid pertama yang dibangun oleh Nabi Muhammad SAW. Dianjurkan shalat 2 rakaat di sini (pahala seperti Umrah).
+    *   **Masjid Qiblatain**: Masjid dengan dua kiblat.
+    *   **Masjid Khandaq (Masjid Tujuh)**: Lokasi perang Khandaq.
+*   **Sore:** Waktu bebas. Bisa kembali ke Masjid Nabawi untuk ibadah, belanja oleh-oleh, atau bersantai.
+*   **Malam:** Ibadah di Masjid Nabawi.
+
+**Hari 5: Keberangkatan dari Madinah**
+
+*   **Pagi:** Shalat Subuh terakhir di Masjid Nabawi. Sarapan.
+*   **Siang:** Check-out dari hotel.
+    *   Menuju **Bandara Internasional Pangeran Mohammad Bin Abdulaziz (MED), Madinah**, untuk penerbangan pulang atau ke destinasi selanjutnya.
+    *   **Alternatif:** Jika penerbangan pulang Anda dari Jeddah, Anda perlu naik HHR kembali ke Jeddah pada hari ke-5.
+
+---
+
+### **Tips Tambahan & Penting:**
+
+1.  **Visa:** Pastikan Anda memiliki visa yang valid. Saudi Arabia menawarkan **eVisa turis** yang cukup mudah diurus secara online.
+2.  **Aplikasi Penting:**
+    *   **Nusuk:** Wajib untuk membuat appointment masuk Raudhah (baik pria maupun wanita). Download dan daftar sebelum keberangkatan.
+    *   **Tawakkalna/Sehhaty:** Dulu penting untuk status kesehatan, sekarang mungkin tidak sekritis dulu, tapi baiknya tetap ada.
+    *   **Uber/Careem:** Untuk transportasi lokal yang nyaman.
+3.  **Akomodasi:**
+    *   **Jeddah:** Pilih hotel di area yang strategis untuk akses ke Al-Balad atau Corniche.
+    *   **Madinah:** Sangat disarankan menginap di hotel yang dekat dengan Masjid Nabawi untuk kemudahan akses ibadah.
+4.  **Pakaian:** Kenakan pakaian yang sopan dan longgar. Wanita wajib mengenakan abaya dan jilbab di tempat umum.
+5.  **Cuaca:** Selalu siapkan topi, kacamata hitam, tabir surya, dan botol air minum yang bisa diisi ulang, terutama jika bepergian di luar musim dingin.
+6.  **Tiket Kereta HHR:** Pesan tiket jauh-jauh hari, terutama jika bepergian di musim ramai. Anda bisa membeli di website resmi HHR.
+7.  **Bahasa:** Bahasa Arab adalah bahasa resmi, tapi Bahasa Inggris cukup umum digunakan di tempat-tempat turis, hotel, dan bandara.
+8.  **Waktu Shalat:** Perjalanan dan aktivitas harus disesuaikan dengan waktu shalat, karena semua toko dan aktivitas akan berhenti sejenak.
+
+Semoga perjalanan Anda lancar dan penuh berkah!"
+Apa perbedaan umroh dan haji secara detail dalam Islam?,"[('Apa', 'ID'), ('perbedaan', 'ID'), ('umroh', 'AR'), ('dan', 'ID'), ('haji', 'AR'), ('secara', 'ID'), ('detail', 'EN'), ('dalam', 'ID'), ('Islam', 'AR'), ('?', 'OTH')]","(0.11, 0.56, 0.33)",preserve,"Tentu, mari kita bahas perbedaan antara Umroh dan Haji secara detail dalam Islam. Keduanya adalah ibadah ziarah ke Baitullah di Makkah, namun memiliki perbedaan fundamental yang meliputi hukum, waktu, rukun, tempat, durasi, dan keutamaannya.
+
+Berikut adalah perbedaannya secara rinci:
+
+### 1. Hukum (Status Kewajiban)
+
+*   **Haji:**
+    *   **Fardhu 'ain (wajib)** bagi setiap Muslim yang memenuhi syarat (mampu secara fisik, finansial, dan mental) sekali seumur hidup.
+    *   Merupakan salah satu dari **Rukun Islam yang Lima**.
+    *   Jika seseorang mampu tetapi tidak melaksanakannya tanpa alasan syar'i, ia berdosa.
+*   **Umroh:**
+    *   Mayoritas ulama (Mazhab Syafi'i dan Hanbali) berpendapat hukumnya **wajib** sekali seumur hidup bagi yang mampu, seperti halnya haji.
+    *   Namun, sebagian ulama lain (Mazhab Hanafi dan Maliki) berpendapat hukumnya **Sunnah Muakkadah (sangat dianjurkan)**, bukan wajib, bagi yang mampu.
+    *   Meskipun ada perbedaan pendapat, sangat dianjurkan untuk melaksanakannya jika ada kemampuan.
+
+### 2. Waktu Pelaksanaan
+
+*   **Haji:**
+    *   Memiliki **waktu khusus dan terbatas**, yaitu pada bulan **Dzulhijjah** (bulan ke-12 dalam kalender Hijriyah). Ritual puncaknya dimulai pada tanggal 8 Dzulhijjah hingga 12 atau 13 Dzulhijjah.
+    *   Jika dilakukan di luar waktu tersebut, maka ibadahnya bukan haji melainkan umroh.
+*   **Umroh:**
+    *   Dapat dilakukan **kapan saja sepanjang tahun**, tidak terbatas pada waktu tertentu.
+    *   Namun, ada waktu-waktu tertentu yang memiliki keutamaan lebih, misalnya Umroh di bulan Ramadhan yang pahalanya setara dengan haji.
+
+### 3. Rukun dan Wajib (Ritual Inti)
+
+*   **Haji:**
+    *   Memiliki ritual yang **lebih banyak, kompleks, dan memakan waktu lebih lama**.
+    *   **Rukun Haji** (yang jika tidak dilakukan maka haji tidak sah):
+        1.  Ihram (niat berhaji)
+        2.  Wukuf di Arafah (ini adalah **puncak ibadah haji** dan paling krusial, tanpanya haji tidak sah)
+        3.  Thawaf Ifadhah (thawaf mengelilingi Ka'bah setelah wukuf)
+        4.  Sa'i (berjalan antara Safa dan Marwah)
+        5.  Tahallul (memotong rambut sebagian/seluruhnya)
+        6.  Tertib pada sebagian besar rukun.
+    *   **Wajib Haji** (jika ditinggalkan, haji tetap sah tapi harus membayar dam/denda):
+        1.  Ihram dari Miqat
+        2.  Mabit (menginap) di Muzdalifah
+        3.  Mabit di Mina
+        4.  Melontar Jumrah
+        5.  Thawaf Wada' (thawaf perpisahan) bagi yang akan meninggalkan Makkah
+        6.  Cukur seluruh rambut kepala (bagi laki-laki, tahallul akbar) atau memendekkan bagi wanita.
+*   **Umroh:**
+    *   Memiliki ritual yang **lebih sedikit dan sederhana**.
+    *   **Rukun Umroh** (yang jika tidak dilakukan maka umroh tidak sah):
+        1.  Ihram (niat berumroh)
+        2.  Thawaf (mengelilingi Ka'bah)
+        3.  Sa'i (berjalan antara Safa dan Marwah)
+        4.  Tahallul (memotong sebagian/seluruh rambut)
+        5.  Tertib pada sebagian besar rukun.
+    *   **Wajib Umroh:**
+        1.  Ihram dari Miqat.
+
+### 4. Tempat Pelaksanaan
+
+*   **Haji:**
+    *   Melibatkan pergerakan ke **beberapa lokasi di luar Masjidil Haram**:
+        *   Makkah (Masjidil Haram untuk Thawaf dan Sa'i)
+        *   **Arafah** (untuk Wukuf)
+        *   **Muzdalifah** (untuk Mabit dan mengumpulkan kerikil)
+        *   **Mina** (untuk Mabit dan melontar Jumrah)
+    *   Perpindahan antar lokasi ini adalah bagian integral dari ibadah haji.
+*   **Umroh:**
+    *   Seluruh rangkaian ibadah umroh dilakukan **di sekitar Masjidil Haram di Makkah** saja (Ka'bah untuk Thawaf dan Safa-Marwah untuk Sa'i). Tidak ada pergerakan ke Arafah, Muzdalifah, atau Mina.
+
+### 5. Durasi Pelaksanaan
+
+*   **Haji:**
+    *   Membutuhkan **beberapa hari** untuk menyelesaikannya. Minimal 5-6 hari, namun biasanya paket haji memakan waktu 10 hari hingga 40 hari tergantung jenis dan pengaturan.
+*   **Umroh:**
+    *   Dapat diselesaikan dalam **beberapa jam** saja (umumnya 2-4 jam).
+
+### 6. Keutamaan dan Pahala
+
+*   **Haji:**
+    *   Haji yang mabrur (diterima) memiliki pahala yang sangat besar, yaitu **balasan surga**.
+    *   Menghapus dosa-dosa yang telah lalu.
+    *   Merupakan puncak pengorbanan dan ketaatan dalam Islam.
+*   **Umroh:**
+    *   Umroh ke Umroh berikutnya adalah **penghapus dosa** di antara keduanya.
+    *   Umroh di bulan Ramadhan pahalanya **setara dengan haji**. Ini tidak berarti menggugurkan kewajiban haji jika seseorang mampu, melainkan menunjukkan besarnya pahala.
+
+### Tabel Perbandingan Singkat:
+
+| Aspek Pembeda       | Haji                                           | Umroh                                        |
+| :------------------ | :--------------------------------------------- | :------------------------------------------- |
+| **Hukum**           | Wajib (`Fardhu 'Ain`) bagi yang mampu (Rukun Islam) | Wajib/Sunnah Muakkadah bagi yang mampu       |
+| **Waktu Pelaksanaan** | Hanya pada bulan Dzulhijjah (8-13 Dzulhijjah) | Kapan saja sepanjang tahun                   |
+| **Rukun Utama**     | Ihram, Wukuf di Arafah, Thawaf Ifadhah, Sa'i, Tahallul | Ihram, Thawaf, Sa'i, Tahallul               |
+| **Tempat Utama**    | Makkah, Arafah, Muzdalifah, Mina               | Hanya Makkah (Masjidil Haram)                |
+| **Durasi**          | Beberapa hari (min. 5-6 hari)                  | Beberapa jam (2-4 jam)                       |
+| **Kompleksitas**    | Sangat kompleks, banyak ritual dan perpindahan | Lebih sederhana                              |
+| **Pahala/Keutamaan**| Haji Mabrur = Surga, penghapus dosa            | Penghapus dosa antara dua Umroh, Umroh Ramadhan setara Haji |
+
+**Kesimpulan:**
+
+Meskipun keduanya adalah ibadah yang sangat mulia di Baitullah, **Haji adalah ibadah puncak dan wajib** bagi yang mampu, dengan ritual yang lebih banyak dan waktu khusus. Sementara itu, **Umroh adalah ibadah yang lebih ringan dan bisa dilakukan kapan saja**, berfungsi sebagai ""haji kecil"" yang juga memiliki keutamaan besar sebagai penghapus dosa. Keduanya adalah bentuk ketaatan dan pengabdian kepada Allah SWT."
+Kedapan fasting di Ramadan itu wajib bagi muslim.,"[('Kedapan', 'ID'), ('fasting', 'EN'), ('di', 'ID'), ('Ramadan', 'ID'), ('itu', 'ID'), ('wajib', 'ID'), ('bagi', 'ID'), ('muslim', 'ID')]","(0.12, 0.88, 0.0)",preserve,Fasting di Ramadan itu wajib bagi muslim.
+How to prepare dokumen umrah dari Indonesia dengan benar.,"[('How', 'EN'), ('to', 'EN'), ('prepare', 'EN'), ('dokumen', 'ID'), ('umrah', 'AR'), ('dari', 'ID'), ('Indonesia', 'ID'), ('dengan', 'ID'), ('benar', 'ID')]","(0.33, 0.56, 0.11)",preserve,"Persiapan dokumen Umrah dari Indonesia memang krusial untuk memastikan perjalanan lancar dan tanpa kendala. Ada beberapa jenis dokumen yang harus kamu siapkan ""dengan benar"".
+
+Berikut adalah panduan lengkapnya:
+
+---
+
+### I. Dokumen Pribadi (Personal Documents)
+
+Ini adalah dokumen dasar yang paling penting dan harus disiapkan pertama kali.
+
+1.  **Paspor Asli:**
+    *   **Masa Berlaku:** Minimal 6 bulan terhitung dari tanggal keberangkatan. Pastikan tidak mepet!
+    *   **Halaman Kosong:** Minimal ada 2-3 halaman kosong yang berurutan untuk stempel visa.
+    *   **Kondisi:** Paspor harus dalam kondisi baik, tidak rusak, terlipat, atau basah.
+    *   **Nama:** Nama di paspor minimal 2 (dua) suku kata. Jika hanya 1 suku kata (misal: ""Rani""), kamu harus membuat endorse nama di kantor imigrasi agar menjadi 3 suku kata (misal: ""Rani Binti Ahmad"" atau ""Rani Sri Dewi""). Ini sangat penting untuk aplikasi visa.
+
+2.  **Kartu Tanda Penduduk (KTP) Asli & Fotokopi:**
+    *   Untuk verifikasi identitas. Pastikan KTP masih berlaku.
+
+3.  **Kartu Keluarga (KK) Asli & Fotokopi:**
+    *   Untuk menunjukkan hubungan kekeluargaan, terutama jika bepergian dengan anggota keluarga atau untuk wanita.
+
+4.  **Buku Nikah Asli & Fotokopi (bagi suami istri):**
+    *   Jika kamu bepergian sebagai pasangan suami istri, dokumen ini penting untuk membuktikan hubungan sah kalian. Terutama jika wanita bepergian dengan suami.
+
+5.  **Akta Lahir Asli & Fotokopi (bagi anak-anak di bawah umur):**
+    *   Jika membawa anak-anak yang belum memiliki KTP.
+
+6.  **Pas Foto Berwarna Terbaru:**
+    *   **Ukuran:** 4x6 cm.
+    *   **Jumlah:** Biasanya 4-6 lembar (untuk cadangan dan berbagai keperluan).
+    *   **Latar Belakang (Background):** Warna putih (polos).
+    *   **Posisi Wajah:** Tampak 80% wajah (close-up).
+    *   **Pakaian:** Tidak menggunakan seragam dinas, tidak memakai kacamata (atau pastikan tidak ada pantulan cahaya/silau), tidak memakai topi/aksesoris kepala lainnya (kecuali hijab bagi wanita Muslimah).
+    *   **Wanita Berhijab:** Hijab harus berwarna gelap/kontras dengan background putih, menutupi kepala hingga leher, dan tidak menutupi wajah.
+
+---
+
+### II. Dokumen Visa & Perjalanan (Visa & Travel Documents)
+
+Ini adalah dokumen yang diurus oleh Penyelenggara Perjalanan Ibadah Umrah (PPIU/Travel Agent) setelah kamu menyerahkan dokumen pribadi di atas.
+
+1.  **Visa Umrah:**
+    *   Ini adalah izin masuk ke Arab Saudi. Proses pengajuan visa akan diurus sepenuhnya oleh PPIU yang kamu pilih. Kamu tidak bisa mengajukan visa Umrah secara mandiri.
+
+2.  **Tiket Pesawat Pulang Pergi:**
+    *   Konfirmasi tiket pesawat pulang pergi dari dan ke Indonesia. Ini akan diatur oleh PPIU.
+
+3.  **Bukti Akomodasi/Hotel:**
+    *   Konfirmasi pemesanan hotel di Mekkah dan Madinah. Ini juga diatur oleh PPIU.
+
+4.  **Asuransi Perjalanan (Travel Insurance):**
+    *   Beberapa paket Umrah sudah menyertakan asuransi perjalanan yang juga mencakup asuransi kesehatan selama di Arab Saudi. Pastikan kamu tahu cakupannya.
+
+5.  **Surat Mahram (Jika Diperlukan):**
+    *   **Perubahan Regulasi:** Saat ini, wanita berusia 18 tahun ke atas diizinkan untuk melakukan Umrah tanpa didampingi mahram. Namun, beberapa PPIU mungkin tetap meminta surat izin dari wali/keluarga jika wanita bepergian sendiri atau dalam kelompok tanpa mahram langsung, demi kenyamanan dan tanggung jawab.
+    *   Jika wanita berusia di bawah 18 tahun, tetap wajib didampingi mahram.
+
+6.  **Surat Rekomendasi dari Kementerian Agama (Kemenag):**
+    *   Biasanya ini diurus oleh pihak travel sebagai bagian dari proses administrasi untuk penerbitan visa. Kamu mungkin tidak perlu mengurusnya secara pribadi.
+
+---
+
+### III. Dokumen Kesehatan (Health Documents)
+
+1.  **Sertifikat Vaksin Meningitis (ICV - International Certificate of Vaccination):**
+    *   **Wajib:** Ini adalah vaksin wajib bagi jemaah Umrah dari Indonesia. Kamu akan mendapatkan buku kuning (ICV) setelah vaksin. Simpan baik-baik.
+    *   **Lokasi:** Bisa didapatkan di Kantor Kesehatan Pelabuhan (KKP) terdekat atau rumah sakit/klinik yang ditunjuk.
+    *   **Waktu:** Idealnya 2-4 minggu sebelum keberangkatan agar kekebalan tubuh terbentuk sempurna.
+
+2.  **Sertifikat Vaksin COVID-19 (jika masih diperlukan):**
+    *   Peraturan bisa berubah. Pastikan untuk selalu mengecek persyaratan terbaru dari pemerintah Arab Saudi dan Indonesia terkait vaksin COVID-19. Simpan kartu atau unduh sertifikat dari aplikasi PeduliLindungi (atau platform lain yang relevan).
+
+3.  **Vaksin Polio (untuk anak-anak):**
+    *   Terkadang diminta untuk anak-anak di bawah usia tertentu. Cek dengan PPIU atau KKP.
+
+4.  **Surat Keterangan Dokter (jika membawa obat resep):**
+    *   Jika kamu memiliki kondisi medis tertentu dan harus membawa obat-obatan resep dalam jumlah banyak, siapkan surat keterangan dari dokter yang menjelaskan kondisi medis dan obat yang kamu bawa.
+
+---
+
+### IV. Dokumen Tambahan/Pendukung (Additional/Supporting Documents)
+
+1.  **Printout Itinerary Perjalanan:**
+    *   Jadwal perjalanan detail dari PPIU.
+
+2.  **Nomor Kontak Penting:**
+    *   Nomor kontak PPIU di Indonesia dan di Arab Saudi.
+    *   Nomor kontak keluarga di Indonesia.
+    *   Nomor KBRI (Kedutaan Besar Republik Indonesia) atau KJRI (Konsulat Jenderal Republik Indonesia) di Arab Saudi.
+
+3.  **Kartu Debit/Kredit & Uang Tunai (Riyal Saudi):**
+    *   Untuk keperluan pribadi selama di sana. Pastikan kartu debit/kredit sudah diaktifkan untuk transaksi internasional.
+
+4.  **Surat Izin Cuti dari Kantor (jika kamu PNS/karyawan):**
+    *   Untuk keperluan administrasi di kantor kamu.
+
+---
+
+### Langkah-langkah Mempersiapkan Dokumen dengan Benar:
+
+1.  **Pilih PPIU Terdaftar:** Pastikan kamu memilih Penyelenggara Perjalanan Ibadah Umrah (PPIU) yang sudah terdaftar resmi di Kementerian Agama RI. Ini adalah langkah paling krusial untuk menghindari penipuan dan memastikan proses Umrahmu legal.
+2.  **Kumpulkan Dokumen Pribadi:** Segera kumpulkan semua dokumen pribadi yang disebutkan di bagian I. Pastikan semua memenuhi persyaratan (masa berlaku paspor, jumlah suku kata nama, foto, dll.). Jika ada yang kurang atau tidak sesuai, segera perbaiki (misal: endorsement nama di paspor).
+3.  **Lakukan Vaksin Meningitis:** Jadwalkan suntik meningitis di KKP atau fasilitas kesehatan yang ditunjuk. Simpan ICV baik-baik.
+4.  **Serahkan Dokumen ke PPIU:** Setelah semua dokumen pribadi lengkap dan valid, serahkan kepada PPIU pilihanmu. Mereka akan membantu proses selanjutnya termasuk aplikasi visa.
+5.  **Pantau Proses:** Jangan sungkan untuk bertanya kepada PPIU mengenai status pengajuan visa dan dokumen perjalanan lainnya.
+6.  **Terima Dokumen Perjalanan:** Setelah visa terbit dan semua persiapan selesai, kamu akan menerima paspor dengan visa, tiket pesawat, dan detail akomodasi dari PPIU.
+7.  **Fotokopi & Digitalisasi:**
+    *   Buat beberapa set fotokopi semua dokumen penting (paspor, visa, KTP, KK, ICV, dll.).
+    *   Simpan salinan digital (scan atau foto) di cloud storage (Google Drive, Dropbox, email) yang bisa kamu akses dari mana saja.
+    *   Bawa satu set fotokopi terpisah dari dokumen asli di koper yang berbeda.
+
+---
+
+Dengan persiapan dokumen yang matang dan benar, insya Allah perjalanan ibadah Umrah Anda akan berjalan lancar dan khusyuk. Selamat mempersiapkan!"
+"Aku mau book flight ke jedah minggu depan, bisa bantu schedule.","[('Aku', 'ID'), ('mau', 'ID'), ('book', 'EN'), ('flight', 'EN'), ('ke', 'ID'), ('jedah', 'AR'), ('minggu', 'ID'), ('depan', 'ID'), (',', 'OTH'), ('bisa', 'ID'), ('bantu', 'ID'), ('schedule', 'EN'), ('.', 'OTH')]","(0.27, 0.64, 0.09)",preserve,"Oke, untuk book flight ke Jeddah minggu depan, aku butuh beberapa detail lagi nih biar bisa bantu schedule dengan tepat.
+
+Bisa kasih tahu aku:
+1.  **Kota keberangkatan** kamu dari mana?
+2.  **Tanggal spesifik** di minggu depan (misal: tanggal berapa sampai berapa) yang kamu inginkan?
+3.  **Jumlah penumpang** (dewasa, anak-anak, bayi)?
+4.  **Maskapai preferensi** atau ada **budget** tertentu?"
